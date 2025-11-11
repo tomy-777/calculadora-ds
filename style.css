@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+* {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .calculadora {
+      background: #222;
+      border-radius: 25px;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+      width: 320px;
+      padding: 20px;
+    }
+
+    .pantalla {
+      background: #000;
+      color: #0f0;
+      font-size: 2.2em;
+      text-align: right;
+      border-radius: 15px;
+      padding: 15px;
+      margin-bottom: 20px;
+      height: 70px;
+      overflow: hidden;
+      word-wrap: break-word;
+      font-family: Orbitron
+    }
+
+    .botones {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    button {
+      font-size: 1.4em;
+      border: none;
+      border-radius: 50%;
+      height: 65px;
+      width: 65px;
+      cursor: pointer;
+      color: #fff;
+      transition: 0.2s;
+    }
+
+    button:active {
+      transform: scale(0.9);
+    }
+
+    .numero {
+      background: #333;
+    }
+
+    .operador {
+      background: #f39c12;
+    }
+
+    .igual {
+      background: #27ae60;
+      grid-column: span 2;
+      border-radius: 40px;
+    }
+
+    .clear {
+      background: #e74c3c;
+    }
+    button:hover {
+        background-color: white;
+        color:black;
+        transition-duration: 0.3s;
+    }
